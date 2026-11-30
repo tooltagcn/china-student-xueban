@@ -40,9 +40,9 @@
 
 ## 维护者说明（发布安装包）
 
-应用安装包由 `china-student`（闭源仓库）的 CI 构建（macOS dmg + Windows exe），需手动上传发布到本仓库的 Releases：
+应用安装包由闭源应用仓库的 CI 构建（macOS dmg + Windows exe），需手动上传发布到本仓库的 Releases：
 
-1. 在 `china-student` 仓库触发 release workflow（push tag `v*`），下载构建产物（artifact）。
+1. 在闭源应用仓库触发 release workflow（push tag `v*`），下载构建产物（artifact）。
 2. 到本仓库 GitHub 页面 → Releases → Draft a new release，选择版本标签。
 3. 上传对应的 `.dmg` / `.exe` 作为附件，发布。
 4. 上方「下载」链接指向的 Latest Releases 即会自动出现新版本。
