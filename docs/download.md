@@ -35,14 +35,5 @@
 ## 环境要求
 
 - Windows 10 及以上 / macOS 11 及以上
-- 本地需约 100MB+ 磁盘空间（含内置本地向量模型与文档解析运行时）
+- 本地需约 100MB+ 磁盘空间
 - 大模型按你选择的本地或云提供商收费，学伴本体不收费、不抽成
-
-## 维护者说明（发布安装包）
-
-应用安装包由闭源应用仓库的 CI 构建（macOS dmg + Windows exe），需手动上传发布到本仓库的 Releases：
-
-1. 在闭源应用仓库触发 release workflow（push tag `v*`），下载构建产物（artifact）。
-2. 到本仓库 GitHub 页面 → Releases → Draft a new release，选择版本标签。
-3. 上传对应的 `.dmg` / `.exe` 作为附件，发布。
-4. 上方「下载」链接指向的 Latest Releases 即会自动出现新版本。
