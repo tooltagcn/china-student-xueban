@@ -40,6 +40,6 @@
   | 年 | ¥398 |
   
   *前100 扫描联系有优惠*
-  ![关注公众号获取激活码](../assets/tooltag_wechat.jpg)
+  ![关注公众号获取激活码](./assets/tooltag_wechat.jpg)
 
 - 未激活 / 已过期的 License 仅影响「生成（AI 产出）/ 下载（文件输出）」类功能，其余只读功能不受影响。
