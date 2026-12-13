@@ -110,8 +110,8 @@
 ## 3 分钟上手
 
 1. [下载并安装](docs/download.md)（Windows / macOS）
-2. 首次打开按引导配置大模型（本地 Ollama 或 OpenAI 兼容）
-3. [扫码关注公众号获取激活码](docs/license.md)，在「设置 → 🔑 License 授权」粘贴激活
+2. 首次打开按引导激活 License，可一键使用 ToolTag 默认模型；想用自己的模型再展开「高级配置」（本地 Ollama 或 OpenAI 兼容）
+3. [扫码关注公众号获取激活码](docs/license.md)，在「🔑 License 授权」卡片粘贴激活
 4. 新建 Agent → 上传教材 → 开始拍题
 
 详细步骤见 **[快速上手](docs/quickstart.md)**。
@@ -120,7 +120,7 @@
 
 | 内容 | 说明 |
 |---|---|
-| [下载与安装](docs/download.md) | 各平台安装包、安装步骤、首次配置 |
+| [下载与安装](docs/download.md) | 各平台安装包（zip）、安装步骤、首次配置 |
 | [快速上手](docs/quickstart.md) | 从零到用起来：配模型 → 建 Agent → 上传教材 → 解题 → 手机扫码 |
 | [License 授权激活](docs/license.md) | 关注公众号获取激活码、激活 / 换绑 |
 | [使用教程目录](docs/tutorials/README.md) | 全部功能的用户向教程索引 |
