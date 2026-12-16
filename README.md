@@ -118,7 +118,7 @@
 
 1. [下载并安装](docs/download.md)（Windows / macOS）
 2. 首次打开按引导激活 License，可一键使用 ToolTag 默认模型；想用自己的模型再展开「高级配置」（本地 Ollama 或 OpenAI 兼容）
-3. [扫码关注公众号获取激活码](docs/license.md)，在「🔑 License 授权」卡片粘贴激活
+3. [扫码关注公众号并回复「激活码」](docs/license.md)获取激活码，在「🔑 License 授权」卡片粘贴激活
 4. 新建 Agent → 上传教材 → 开始拍题
 
 详细步骤见 **[快速上手](docs/quickstart.md)**。
@@ -129,7 +129,7 @@
 |---|---|
 | [下载与安装](docs/download.md) | 各平台安装包（zip）、安装步骤、首次配置 |
 | [快速上手](docs/quickstart.md) | 从零到用起来：配模型 → 建 Agent → 上传教材 → 解题 → 手机扫码 |
-| [License 授权激活](docs/license.md) | 关注公众号获取激活码、激活 / 换绑 |
+| [License 授权激活](docs/license.md) | 关注公众号回复「激活码」获取、激活 / 换绑 |
 | [使用教程目录](docs/tutorials/README.md) | 全部功能的用户向教程索引 |
 
 ## 授权说明
@@ -152,8 +152,8 @@
 
 <div align="center">
 
-<img src="assets/tooltag_wechat.jpg" width="160" alt="关注公众号获取激活码">
+<img src="assets/tooltag_wechat.jpg" width="160" alt="关注公众号回复激活码获取激活码">
 
-<p>扫码关注公众号，获取激活码与更新</p>
+<p>扫码关注公众号，回复「激活码」获取激活码与更新</p>
 
 </div>
