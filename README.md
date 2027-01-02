@@ -8,7 +8,7 @@
 
 <p>教材与数据只留在自己电脑里 · 电脑运行，手机同 WiFi 扫码即用</p>
 
-<p><a href="docs/download.md">下载安装</a> · <a href="docs/quickstart.md">快速上手</a> · <a href="docs/tutorials/README.md">全部教程</a> · <a href="docs/license.md">授权激活</a></p>
+<p><a href="docs/download.md">下载安装</a> · <a href="docs/quickstart.md">快速上手</a> · <a href="docs/tutorials/README.md">全部教程</a> · <a href="docs/license.md">授权激活</a> · <a href="https://tooltagcn.github.io/china-student-xueban/">在线站点</a></p>
 
 </div>
 

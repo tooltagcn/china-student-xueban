@@ -1,0 +1,62 @@
+/* 文档站补充样式：与落地页同一套暖纸色 + 墨绿配色 */
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #1c2a24;
+  --md-primary-fg: #1c2a24;
+  --md-primary-bg: #fffdf8;
+  --md-accent-fg-color: #1f7a5a;
+  --md-default-bg-color: #f7f4ec;
+  --md-typeset-a-color: #1f7a5a;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #121815;
+  --md-accent-fg-color: #4fb98d;
+  --md-typeset-a-color: #4fb98d;
+}
+
+.md-header__button.md-logo img,
+.md-nav__button.md-logo img {
+  border-radius: 7px;
+}
+
+/* 顶部标题用衬线，和落地页保持气质一致 */
+.md-header__title,
+.md-typeset h1,
+.md-typeset h2 {
+  font-family: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", Georgia, serif;
+  letter-spacing: .005em;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+}
+
+.md-typeset img {
+  border-radius: 10px;
+}
+
+.md-typeset table:not([class]) {
+  border-radius: 8px;
+}
+
+/* 首页（项目总览）居中 Logo/标题区 */
+.md-typeset h1[id="学伴"] {
+  text-align: center;
+  font-size: 0;
+}
+
+.md-typeset h1[id="学伴"]::after {
+  content: "学伴";
+  font-size: 2.2em;
+  line-height: 1.2;
+}
+
+.md-typeset p:has(> img[alt="学伴 Logo"]) {
+  margin-bottom: 0;
+}
+
+/* 让项目总览页的居中块看起来像落地页 hero */
+.md-typeset div[align="center"] {
+  margin: 1.2rem 0 1.6rem;
+}

@@ -1,0 +1,68 @@
+site_name: 学伴
+site_description: 学伴是本地优先的 AI 学习搭子，面向 9 年义务教育；教材与数据只留在自己电脑里，拍一道题分步讲透。
+site_url: https://tooltagcn.github.io/china-student-xueban/
+docs_dir: site-src
+site_dir: _site
+use_directory_urls: false
+strict: true
+
+theme:
+  name: material
+  language: zh
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+
+extra_css:
+  - assets/docs-extra.css
+
+extra:
+  generator: false
+  homepage: https://tooltagcn.github.io/china-student-xueban/
+
+nav:
+  - 项目总览: overview.md
+  - 下载与安装: docs/download.md
+  - 快速上手: docs/quickstart.md
+  - 使用教程:
+      - 教程目录: docs/tutorials/index.md
+      - 教材讲义与文档库: docs/tutorials/documents-and-handouts.md
+  - License 授权激活: docs/license.md
+
+markdown_extensions:
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
+  - attr_list
+  - admonition
+  - md_in_html
+  - tables
+
+validation:
+  links:
+    absolute_links: relative_to_docs
+    unrecognized_links: warn
+  omitted_files: warn

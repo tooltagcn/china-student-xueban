@@ -1,0 +1,5 @@
+# 构建产物（GitHub Pages 由 CI 构建）
+site-src/
+_site/
+.venv/
+__pycache__/
