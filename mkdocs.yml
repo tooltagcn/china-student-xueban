@@ -1,5 +1,5 @@
 site_name: 学伴
-site_description: 学伴是本地优先的 AI 学习搭子，面向 9 年义务教育；教材与数据只留在自己电脑里，拍一道题分步讲透。
+site_description: 学伴是本地优先的 AI 学习搭子，面向 1-9年级；教材与数据只留在自己电脑里，拍一道题分步讲透。
 site_url: https://tooltagcn.github.io/china-student-xueban/
 docs_dir: site-src
 site_dir: _site
